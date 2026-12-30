@@ -64,4 +64,4 @@ A distributed **Network Observability System** designed for high-frequency data 
 
 ## My Credentials:-
 -  **LinkedIn:** Parthav Pratim [https://www.linkedin.com/in/parthav-pratim-557485292/]
--  **Email:** [watashinosoulsociety0210@gmail.com]
+-  **Email:** [pratimparthav@gmail.com]
