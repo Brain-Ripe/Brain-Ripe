@@ -36,7 +36,7 @@ A distributed **Network Observability System** designed for high-frequency data 
 
 **Frameworks & Core:** `Spring Boot` `Spring Data JPA` `Spring Security` `RESTful APIs`
 
-**Tools & Environment:** `Linux (Garuda/Arch)` `Git/GitHub` `Postman` `Docker` `Maven`
+**Tools & Environment:** `Linux (Fedora)` `Git/GitHub` `Postman` `Docker` `Maven`
 
 ---
 
